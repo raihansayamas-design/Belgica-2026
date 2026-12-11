@@ -1,0 +1,5 @@
+- **Nama lengkap: Muhammad Raihan**
+- **NIM:123260192**
+- **Kelas:IF-E**
+- **Nama Kelompok:Belgica**
+- **Hobi:Bermain Game**
