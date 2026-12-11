@@ -1,5 +1,5 @@
-Fasty Wulandari 'Alimatur Rofi'ah
-123260036
-IF-A
-Belgica
-Mendengarkan musik
+Nama Lengkap: Fasty Wulandari 'Alimatur Rofi'ah
+NIM: 123260036
+Kelas: IF-A
+Nama Kelompok: Belgica
+Hobi: Mendengarkan musik
