@@ -1,0 +1,5 @@
+- **Nama lengkap: Marcel Daniel Saputra Boyoh**
+- **NIM: 123260096**
+- **Kelas: IF-C**
+- **Nama Kelompok: Belgica**
+- **Hobi: Musik**
